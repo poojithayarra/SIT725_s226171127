@@ -1,0 +1,23 @@
+<body>
+<div class="container">
+
+    <h1>🎓 Real-Time Student Feedback Dashboard</h1>
+
+    <div class="online-users">
+        Users Online: <span id="count">0</span>
+    </div>
+
+    <div class="input-section">
+        <input type="text" id="feedbackInput" placeholder="Share your feedback...">
+        <button onclick="sendFeedback()">Submit</button>
+    </div>
+
+    <h2>📢 Live Feedback</h2>
+
+    <ul id="feedbackList"></ul>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
